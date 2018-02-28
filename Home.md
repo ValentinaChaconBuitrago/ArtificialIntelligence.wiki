@@ -10,8 +10,8 @@ https://arxiv.org/pdf/1703.02442.pdf
 # Artificial Intelligence CrashCourse
 https://developers.google.com/machine-learning/crash-course/ml-intro
 
-#TensorFlow Workshops
+# TensorFlow Workshops
 https://github.com/tensorflow/workshops
 
-#Google AI education
+# Google AI education
 https://ai.google/education#?modal_active=none
