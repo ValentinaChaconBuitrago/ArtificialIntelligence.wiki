@@ -4,6 +4,9 @@
 ## Google AI education
 https://ai.google/education#?modal_active=none
 
+## Microsoft AI, Machine Learning overview
+https://www.microsoft.com/en-us/research/wp-content/uploads/2017/03/Ghahramani.pdf
+
 ## TensorFlow Workshops
 https://github.com/tensorflow/workshops
 
